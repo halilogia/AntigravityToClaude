@@ -84,16 +84,23 @@ class TestAntigravityToClaude(unittest.TestCase):
                 for l in f:
                     nodes.append(json.loads(l))
 
-            # user, assistant, last-prompt
-            self.assertEqual(len(nodes), 3)
-            self.assertEqual(nodes[0]["type"], "user")
-            self.assertIsNone(nodes[0]["parentUuid"])
+            # queue-operation (enqueue, dequeue), ai-title, user, assistant (thinking), assistant (text), last-prompt
+            self.assertEqual(len(nodes), 7)
+            self.assertEqual(nodes[0]["type"], "queue-operation")
+            self.assertEqual(nodes[1]["type"], "queue-operation")
+            self.assertEqual(nodes[2]["type"], "ai-title")
 
-            self.assertEqual(nodes[1]["type"], "assistant")
-            self.assertEqual(nodes[1]["parentUuid"], nodes[0]["uuid"])
+            self.assertEqual(nodes[3]["type"], "user")
+            self.assertIsNone(nodes[3]["parentUuid"])
 
-            self.assertEqual(nodes[2]["type"], "last-prompt")
-            self.assertEqual(nodes[2]["leafUuid"], nodes[1]["uuid"])
+            self.assertEqual(nodes[4]["type"], "assistant")
+            self.assertEqual(nodes[4]["parentUuid"], nodes[3]["uuid"])
+
+            self.assertEqual(nodes[5]["type"], "assistant")
+            self.assertEqual(nodes[5]["parentUuid"], nodes[4]["uuid"])
+
+            self.assertEqual(nodes[6]["type"], "last-prompt")
+            self.assertEqual(nodes[6]["leafUuid"], nodes[5]["uuid"])
 
 if __name__ == "__main__":
     unittest.main()
