@@ -37,7 +37,7 @@ flowchart TD
    - `detect_project_dir()` ile araç çağrılarında (read/write/command) en sık geçen geçerli repo yolunu analiz ederek oturumun ait olduğu gerçek projeyi belirler.
 
 2. **`src/converter.py` (Dönüştürme ve DAG Üretimi)**:
-   - **Slugify Standartı**: `C:\Users\Halil Emre\Desktop\LifeOS` -> `C--Users-Halil-Emre-Desktop-LifeOS` (Claude Code konvansiyonu).
+   - **Slugify Standartı**: `C:\Users\example\Desktop\LifeOS` -> `C--Users-example-Desktop-LifeOS` (Claude Code konvansiyonu).
    - **DAG Hiyerarşisi**:
      - `user` mesajı: `parentUuid: null` veya önceki `assistant` UUID'si.
      - `assistant` mesajı: `parentUuid: user_uuid`, metin ve araç blokları.

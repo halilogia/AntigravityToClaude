@@ -15,8 +15,8 @@ from .scanner import clean_prompt_text, get_claude_dir
 def slugify_project_path(path: str) -> str:
     r"""
     Converts a filesystem path to Claude Code's slug format:
-    e.g. C:\Users\Halil Emre\Desktop\GitHub\Public\LifeOS
-      -> C--Users-Halil-Emre-Desktop-GitHub-Public-LifeOS
+    e.g. C:\Users\example\Desktop\GitHub\Public\LifeOS
+      -> C--Users-example-Desktop-GitHub-Public-LifeOS
     """
     norm = os.path.normpath(path)
     # Replace drive colon C: with C--

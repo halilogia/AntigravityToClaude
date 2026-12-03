@@ -5,6 +5,12 @@ Format [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) ve [Semantic Ver
 
 ---
 
+## [Unreleased]
+
+### Added
+- **DESIGN.md**: Konsol arayüzü için iki katmanlı tasarım sistemi (YAML token'ları + bileşen kuralları) ile görsel kayma (UI drift) kalkanı.
+- **AGENTS.md**: Ajan oturumları için değişmez sınırlar, dizin sözleşmesi ve Definition of Done.
+
 ## [1.2.0] - 2026-10-21
 
 ### Added

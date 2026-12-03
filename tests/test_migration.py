@@ -15,9 +15,9 @@ from src.converter import slugify_project_path, convert_conversation
 
 class TestAntigravityToClaude(unittest.TestCase):
     def test_slugify(self):
-        p1 = r"C:\Users\Halil Emre\Desktop\GitHub\Public\LifeOS"
+        p1 = r"C:\Users\ExampleUser\Desktop\GitHub\Public\LifeOS"
         s1 = slugify_project_path(p1)
-        self.assertTrue(s1.startswith("C--Users-Halil-Emre"))
+        self.assertTrue(s1.startswith("C--Users-ExampleUser"))
         self.assertNotIn(":", s1)
         self.assertNotIn("\\", s1)
         self.assertNotIn(" ", s1)

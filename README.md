@@ -66,10 +66,12 @@ python main.py --force
 | Belge | Açıklama |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | DAG dönüşümü, slugify ve dosya mimarisi |
+| [DESIGN.md](DESIGN.md) | Konsol tasarım sistemi, renk/tipografi token'ları |
+| [AGENTS.md](AGENTS.md) | Ajan çalışma kuralları ve değişmez sınırlar |
 | [ROADMAP.md](ROADMAP.md) | Sürüm aşamaları ve gelecek hedefleri |
 | [CHANGELOG.md](CHANGELOG.md) | SemVer sürüm geçmişi |
-| [KNOWLEDGE.md](KNOWLEDGE.md) | Mühendislik hafızası ve Claude Code mimari notları |
-| [TASKS.md](TASKS.md) | Aktif görev takibi |
+| [KNOWLEDGE.md](KNOWLEDGE.md) | Mimari değişmezler, format sözleşmeleri ve tuzaklar |
+| [TASKS.md](TASKS.md) | Aktif sprint, kalite kapısı ve backlog |
 | [SKILLS.md](SKILLS.md) | Antigravity ve Claude Code beceri kılavuzu |
 | [LICENSE](LICENSE) | GNU General Public License v3.0 (GPL-3.0) |
 
