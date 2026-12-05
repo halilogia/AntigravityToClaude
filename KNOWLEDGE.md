@@ -81,8 +81,8 @@ Tool calls must be emitted as `tool_use` on the assistant node **and** answered 
 4. Collapse repeated hyphens, preserving the leading `--`.
 
 ```text
-C:\Users\Halil Emre\Desktop\GitHub\Public\LifeOS
-→ C--Users-Halil-Emre-Desktop-GitHub-Public-LifeOS
+C:\Users\Alice User\Projects\MyApp
+→ C--Users-Alice-User-Projects-MyApp
 ```
 
 Do not "improve" this. Claude Code matches directories by this exact string.
