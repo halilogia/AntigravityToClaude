@@ -2,6 +2,7 @@
 
 > **Open-source bridge that converts Google Antigravity conversation histories into native Anthropic Claude Code DAG sessions.**
 
+[![Release](https://img.shields.io/badge/Release-v1.0.0-success.svg?style=flat-square&logo=github)](https://github.com/halilogia/AntigravityToClaude/releases/tag/v1.0.0)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B%20(Zero%20Deps)-3776AB?style=flat-square&logo=python&logoColor=white)](main.py)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-brightgreen?style=flat-square)](main.py)
